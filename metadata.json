@@ -1,0 +1,6 @@
+{
+  "name": "VoicePay",
+  "description": "VoicePay — Speak. Verify. Transfer. Protect. A voice-first INR digital wallet.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

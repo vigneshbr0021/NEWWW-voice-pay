@@ -1,0 +1,16 @@
+{
+  "/app/applet/contracts/VoicePayRegistry.sol": {
+    "jobHash": "solc-0_8_24-af4d9ca09f2b4f2e6969dbf64ec2cfbce78e5a74",
+    "isolated": false,
+    "compilerType": "solc",
+    "artifactPaths": [
+      "/app/applet/hardhat-artifacts/contracts/VoicePayRegistry.sol/VoicePayRegistry.json"
+    ],
+    "buildInfoPath": "/app/applet/hardhat-artifacts/build-info/solc-0_8_24-af4d9ca09f2b4f2e6969dbf64ec2cfbce78e5a74.json",
+    "buildInfoOutputPath": "/app/applet/hardhat-artifacts/build-info/solc-0_8_24-af4d9ca09f2b4f2e6969dbf64ec2cfbce78e5a74.output.json",
+    "typeFilePath": "/app/applet/hardhat-artifacts/contracts/VoicePayRegistry.sol/artifacts.d.ts",
+    "wasm": false,
+    "artifactsDirectory": "/app/applet/hardhat-artifacts",
+    "emitsTypeDeclarations": true
+  }
+}

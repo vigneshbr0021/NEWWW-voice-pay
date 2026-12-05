@@ -1,0 +1,26 @@
+fastapi==0.115.12
+uvicorn[standard]==0.34.0
+pydantic==2.10.6
+pydantic-settings==2.8.1
+email-validator==2.2.0
+SQLAlchemy==2.0.38
+alembic==1.15.1
+passlib==1.7.4
+PyJWT==2.10.1
+cryptography==44.0.2
+web3==7.8.0
+python-dotenv==1.0.1
+# PostgreSQL driver (uncomment when deploying with PostgreSQL)
+# psycopg[binary]==3.2.5
+
+# Testing dependencies
+pytest==8.3.5
+httpx==0.28.1
+
+# Optional Stage 13 VoicePay Shield ML dependencies (Shield works cleanly without these
+# using deterministic lexical/rule-based scoring; uncomment to train/evaluate ML models
+# on a verified labelled dataset):
+# scikit-learn==1.6.1
+# xgboost==2.1.4
+# transformers==4.49.0
+# torch==2.6.0
